@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "donut_odds",
+  "version": "${version}",
+  "name": "Donut Odds Toolkit",
+  "description": "Local gambling statistics, bet tracking, and provable-fair verification tools.",
+  "authors": ["B33"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.b33.donutodds.DonutOddsClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
